@@ -18,9 +18,9 @@ make
 ./client 12345 "Hello World"     # in a second terminal
 ```
 
-## About this version
+## Speed
 
-This is an early version of the project, with the pause between two signals tuned later. The client waits 0.8 ms after every bit. When I measured it, 100 characters took about 0.6 seconds.
+The client waits 0.8 ms after every bit. When I measured it, 100 characters took about 0.6 seconds.
 
 ## Use of AI
 
