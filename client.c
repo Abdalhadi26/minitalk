@@ -46,7 +46,7 @@ static void send_char(pid_t server_pid, char c)
 			kill(server_pid, SIGUSR1);
 		else
 			kill(server_pid, SIGUSR2);
-		usleep(10000);
+		usleep(800);
 		i--;
 	}
 }

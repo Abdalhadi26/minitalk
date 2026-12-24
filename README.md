@@ -20,7 +20,7 @@ make
 
 ## About this version
 
-This is an early version of the project. The client waits 10 ms after every bit, so long messages are slow.
+This is an early version of the project, with the pause between two signals tuned later. The client waits 0.8 ms after every bit. When I measured it, 100 characters took about 0.6 seconds.
 
 ## Use of AI
 
